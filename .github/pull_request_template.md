@@ -11,8 +11,4 @@
 - [ ] PNG and HTML player export still work
 - [ ] Panel: closed by default, peek on hover, pin/`\` locks open
 
-## Checklist
-- [ ] Each file under `src/` stays under 800 lines (CI will also check this)
-- [ ] No external libraries added
-- [ ] Canvas 2D only — no WebGL
-- [ ] Committed after each working sub-change
+`scripts/check.sh` covers file size, libraries, WebGL and syntax, and CI runs it.
